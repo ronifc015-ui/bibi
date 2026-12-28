@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bibi Calçados | Loja 215 — Av. Raul Lopes, Teresina - PI</title>
+  <meta name="description" content="Bibi Calçados (P & R Comércio de Calçados LTDA | CNPJ: 10.941.232/0001-06). Calçados infantis confortáveis, anatômicos e estilosos desde 2009 na Avenida Raul Lopes, 1000 — Loja 215, Bairro Dos Noivos, Teresina - PI." />
+
+  <!-- Google Fonts: Quicksand & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              DEFAULT: '#FFFDF8',
+              soft: '#F5F9FF',
+              border: '#E8EEF5',
+            },
+            brand: {
+              DEFAULT: '#0284C7',
+              dark: '#0369A1',
+              deep: '#0C4A6E',
+              light: '#38BDF8',
+              soft: 'rgba(2, 132, 199, 0.10)',
+            },
+            sun: {
+              DEFAULT: '#F59E0B',
+              bright: '#FBBF24',
+              soft: 'rgba(245, 158, 11, 0.14)',
+            },
+            coral: {
+              DEFAULT: '#F43F5E',
+              soft: 'rgba(244, 63, 94, 0.12)',
+            },
+            ink: {
+              DEFAULT: '#1E293B',
+              muted: '#475569',
+              subtle: '#64748B',
+            }
+          },
+          fontFamily: {
+            display: ['"Quicksand"', 'system-ui', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 20px 45px -18px rgba(3, 105, 161, 0.12)',
+            brandGlow: '0 14px 30px -10px rgba(2, 132, 199, 0.35)',
+            sunGlow: '0 12px 26px -10px rgba(245, 158, 11, 0.42)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFDF8;
+      color: #1E293B;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Quicksand', system-ui, sans-serif;
+    }
+
+    .hero-playful {
+      background-color: #FFFDF8;
+      background-image:
+        radial-gradient(circle at 88% 16%, rgba(2, 132, 199, 0.10) 0%, transparent 42%),
+        radial-gradient(circle at 12% 84%, rgba(245, 158, 11, 0.11) 0%, transparent 44%),
+        radial-gradient(circle at 52% 10%, rgba(244, 63, 94, 0.06) 0%, transparent 38%),
+        radial-gradient(rgba(2, 132, 199, 0.06) 1.2px, transparent 1.2px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+    }
+
+    .card-bibi {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-bibi:hover {
+      transform: translateY(-4px);
+      border-color: rgba(2, 132, 199, 0.4);
+      box-shadow: 0 22px 42px -18px rgba(2, 132, 199, 0.18);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand selection:text-white">
+
+  <!-- ==================== 1. HEADER FIXO COM GLASSMORPHISM ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-cream/85 backdrop-blur-md border-b border-cream-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Logotipo Exclusivo em SVG (Pegadinha / Estrela + Monograma Bibi / BC) -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center border-2 border-sun-bright/70 shadow-brandGlow group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-8 h-8" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <!-- Pegadinha infantil estilizada -->
+            <ellipse cx="22" cy="27" rx="8" ry="6.5" fill="#FFFFFF" />
+            <circle cx="14.5" cy="17.5" r="2.7" fill="#FBBF24" />
+            <circle cx="20" cy="13.5" r="2.9" fill="#FBBF24" />
+            <circle cx="26.2" cy="14.5" r="2.7" fill="#FBBF24" />
+            <circle cx="30.5" cy="19.2" r="2.3" fill="#F43F5E" />
+            <!-- Monograma BC dentro da pegadinha -->
+            <text x="22" y="30.2" text-anchor="middle" fill="#0369A1" font-family="Quicksand, sans-serif" font-weight="700" font-size="9.5" letter-spacing="0.2">BC</text>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-xl sm:text-2xl font-bold tracking-tight text-brand-deep leading-none">
+            Bibi <span class="text-coral">Calçados</span>
+          </span>
+          <span class="block text-[10px] tracking-[0.2em] text-sun uppercase mt-1 font-bold">
+            Loja 215 • Teresina
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-ink-muted">
+        <a href="#inicio" class="hover:text-brand transition-colors">Início</a>
+        <a href="#sobre" class="hover:text-brand transition-colors">Sobre</a>
+        <a href="#catalogo" class="hover:text-brand transition-colors">Catálogo</a>
+        <a href="#atendimento" class="hover:text-brand transition-colors">Atendimento</a>
+        <a href="#localizacao" class="hover:text-brand transition-colors">Localização</a>
+      </nav>
+
+      <!-- CTA + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openConsultationModal('Tênis Fisioflex Infantil')" class="bg-gradient-to-r from-sun to-amber-500 hover:from-amber-500 hover:to-sun text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-2xl transition shadow-sunGlow cursor-pointer">
+          Consultar Numeração
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-xl border border-cream-border bg-white text-brand-deep hover:border-brand transition cursor-pointer">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-cream-border px-6 py-5 space-y-2 text-sm shadow-soft">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-brand-deep hover:bg-brand-soft hover:text-brand transition">Início</a>
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-brand-deep hover:bg-brand-soft hover:text-brand transition">Sobre</a>
+      <a href="#catalogo" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-brand-deep hover:bg-brand-soft hover:text-brand transition">Catálogo</a>
+      <a href="#atendimento" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-brand-deep hover:bg-brand-soft hover:text-brand transition">Atendimento</a>
+      <a href="#localizacao" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-brand-deep hover:bg-brand-soft hover:text-brand transition">Localização</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="inicio" class="hero-playful pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-cream-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Coluna Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-soft border border-brand/20 text-brand-dark text-xs font-bold tracking-wider uppercase">
+            <span class="w-2.5 h-2.5 rounded-full bg-coral animate-pulse"></span>
+            Teresina - PI • Desde 2009 • Loja 215
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.55rem] font-bold leading-[1.12] text-brand-deep">
+            Passinhos felizes com <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand to-coral">conforto, anatomia</span> e muito estilo.
+          </h1>
+
+          <p class="text-ink-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+            Na <strong class="text-brand-deep font-semibold">Bibi Calçados (P &amp; R Comércio de Calçados LTDA)</strong>, cada par é pensado para respeitar o crescimento natural dos pés infantis — dos primeiros passos à fase escolar, com leveza, segurança e diversão.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#catalogo" class="bg-brand hover:bg-brand-dark text-white font-bold px-7 py-4 rounded-2xl transition shadow-brandGlow flex items-center gap-2.5">
+              <span>Ver Catálogo</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="https://wa.me/5586999990000" target="_blank" rel="noopener noreferrer" class="js-wa-direct px-7 py-4 rounded-2xl border-2 border-cream-border bg-white hover:border-emerald-500 text-brand-deep font-bold transition flex items-center gap-2.5 shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              Falar no WhatsApp
+            </a>
+          </div>
+
+          <!-- 3 Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-cream-border max-w-xl">
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-brand">+17 anos</p>
+              <p class="text-xs text-ink-subtle mt-0.5">Em Teresina - PI</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-coral">100% Infantil</p>
+              <p class="text-xs text-ink-subtle mt-0.5">Linha Bibi completa</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-sun">Loja 215</p>
+              <p class="text-xs text-ink-subtle mt-0.5">Av. Raul Lopes, 1000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Institucional Lateral em Azul Profundo -->
+        <div class="lg:col-span-5">
+          <div class="bg-brand-deep text-white rounded-3xl p-7 sm:p-9 shadow-brandGlow relative overflow-hidden">
+            <div class="absolute -top-16 -right-16 w-48 h-48 bg-brand-light/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-44 h-44 bg-sun-bright/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col items-center text-center border border-white/15 rounded-2xl p-6 sm:p-7 bg-white/5">
+              <div class="w-20 h-20 rounded-3xl bg-white/10 border-2 border-sun-bright/60 flex items-center justify-center mb-4">
+                <svg class="w-14 h-14" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+                  <ellipse cx="22" cy="27" rx="8.5" ry="7" fill="#FFFFFF" />
+                  <circle cx="14" cy="17" r="2.9" fill="#FBBF24" />
+                  <circle cx="19.8" cy="13" r="3" fill="#FBBF24" />
+                  <circle cx="26.2" cy="14" r="2.8" fill="#FBBF24" />
+                  <circle cx="30.8" cy="19" r="2.4" fill="#F43F5E" />
+                  <text x="22" y="30.2" text-anchor="middle" fill="#0369A1" font-family="Quicksand, sans-serif" font-weight="700" font-size="9.5">BC</text>
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.22em] text-sun-bright font-bold">Bibi Calçados • CNPJ Ativo</span>
+              <h2 class="font-display text-2xl font-bold text-white mt-1">
+                P &amp; R Comércio de Calçados
+              </h2>
+              <p class="text-xs text-sky-200 mt-1 font-mono">
+                CNPJ: 10.941.232/0001-06
+              </p>
+
+              <div class="w-full h-px bg-white/15 my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-sky-200">Seg a Sáb</span>
+                  <span class="text-white font-semibold">10:00 às 22:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-sky-200">Dom e Feriados</span>
+                  <span class="text-white font-semibold">14:00 às 20:00</span>
+                </div>
+                <div class="flex justify-between gap-2 pt-1">
+                  <span class="text-sky-200">WhatsApp</span>
+                  <a id="heroWhatsappLink" href="https://wa.me/5586999990000" target="_blank" rel="noopener noreferrer" class="text-sun-bright hover:underline font-bold">(86) 99999-0000</a>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-sky-200">E-mail</span>
+                  <a href="mailto:contato@bibicalcadosthe.com.br" class="text-sky-100 hover:text-white font-medium truncate max-w-[185px]">contato@bibicalcadosthe.com.br</a>
+                </div>
+              </div>
+              <p class="text-[10px] text-sky-200/80 mt-3 leading-tight">
+                *Horários e telefone de referência (editáveis).
+              </p>
+            </div>
+
+            <div class="relative z-10 mt-4 flex items-center justify-between text-xs text-sky-200 px-1">
+              <span class="font-mono">CEP 64048-110</span>
+              <button onclick="openConsultationModal('Tênis Fisioflex Infantil')" class="text-sun-bright hover:text-white font-bold transition cursor-pointer">
+                Consultar Numeração &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOBRE NÓS & 4 PILARES ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-cream-border bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.26em] text-brand">Nossa História</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-deep leading-tight">
+            Cuidando dos pés infantis em Teresina desde 2009.
+          </h2>
+          <p class="text-ink-muted leading-relaxed">
+            Aberta em <strong class="text-brand-deep font-semibold">30 de junho de 2009</strong>, a <strong class="text-brand-deep font-semibold">Bibi (P &amp; R Comércio de Calçados LTDA)</strong> é referência em calçados infantis na <strong class="text-brand-deep font-semibold">Avenida Raul Lopes, 1000 — Loja 215, Bairro Dos Noivos, Teresina - PI</strong>.
+          </p>
+          <p class="text-ink-muted leading-relaxed">
+            Com situação cadastral ativa (<span class="font-mono text-brand-deep font-semibold">CNPJ: 10.941.232/0001-06</span>), oferecemos a linha completa <strong class="text-brand-deep font-semibold">Bibi</strong> com foco em conforto fisiológico, durabilidade e design alegre que acompanha cada fase da infância.
+          </p>
+        </div>
+
+        <!-- 4 Pilares -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <div class="bg-cream border border-cream-border rounded-3xl p-6 card-bibi">
+            <div class="w-11 h-11 rounded-2xl bg-brand-soft border border-brand/20 text-brand flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.3L20.5 9l-4.2 4.1 1 5.9L12 16.2 6.7 19l1-5.9L3.5 9l5.9-.7L12 3z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mb-2">Conforto &amp; Anatomia</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Palmilhas anatômicas, materiais respiráveis e solados flexíveis que dão liberdade total de movimento.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cream-border rounded-3xl p-6 card-bibi">
+            <div class="w-11 h-11 rounded-2xl bg-coral-soft border border-coral/20 text-coral flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.35-7-10a4 4 0 017-2.65A4 4 0 0119 11c0 5.65-7 10-7 10z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mb-2">Primeiros Passos</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Modelos macios e leves para bebês que estão engatinhando ou começando a caminhar com mais firmeza e equilíbrio.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cream-border rounded-3xl p-6 card-bibi">
+            <div class="w-11 h-11 rounded-2xl bg-sun-soft border border-sun/25 text-sun flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mb-2">Escolar &amp; Dia a Dia</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Tênis fáceis de calçar, resistentes e práticos para a rotina na escola, parquinho e passeios em família.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cream-border rounded-3xl p-6 card-bibi">
+            <div class="w-11 h-11 rounded-2xl bg-brand-soft border border-brand/20 text-brand flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mb-2">Atendimento Especializado</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Nossa equipe na Loja 215 orienta mães e pais na escolha da numeração ideal para garantir conforto duradouro.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CATÁLOGO FILTRÁVEL EM TEMPO REAL ==================== -->
+  <section id="catalogo" class="py-20 lg:py-24 border-b border-cream-border bg-cream-soft/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.26em] text-brand">Catálogo Infantil</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-deep mt-2">
+          Linhas pensadas para cada fase
+        </h2>
+        <p class="text-ink-muted text-sm sm:text-base mt-3">
+          Filtre por categoria em tempo real e clique em <strong class="text-coral">Consultar Disponibilidade</strong> para verificar numeração e cores na Loja 215.
+        </p>
+
+        <!-- Botões de Filtro -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-white border border-cream-border shadow-sm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand text-white transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="bebe" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-muted hover:text-brand transition cursor-pointer">
+            Bebê &amp; Primeiros Passos
+          </button>
+          <button data-filter="escolar" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-muted hover:text-brand transition cursor-pointer">
+            Tênis &amp; Escolar
+          </button>
+          <button data-filter="sandalias" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-muted hover:text-brand transition cursor-pointer">
+            Sandálias &amp; Festas
+          </button>
+          <button data-filter="acessorios" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-muted hover:text-brand transition cursor-pointer">
+            Acessórios &amp; Meias
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 8 Cards -->
+      <div id="catalogGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="bebe" class="catalog-card reveal bg-white border border-sun/45 rounded-3xl p-6 flex flex-col justify-between card-bibi relative shadow-sm">
+          <span class="absolute -top-3 right-4 bg-gradient-to-r from-sun to-coral text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Queridinho
+          </span>
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-brand font-bold">Bebê</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-brand-soft text-brand-dark">
+                <span class="w-2 h-2 rounded-full bg-brand"></span> Azul / Rosa
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Tênis Primeiros Passos</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Solado superfleível e macio que acompanha os movimentos naturais do pezinho do bebê com total segurança.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Numeração: 16 ao 22</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Tênis Primeiros Passos')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="bebe" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-brand font-bold">Bebê</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-sun-soft text-amber-800">
+                <span class="w-2 h-2 rounded-full bg-sun"></span> Caramelo / Off
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Sandália Soft Baby</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Abertura prática e acabamento suave que protege os dedos e mantém o pezinho fresquinho nos dias quentes de Teresina.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Numeração: 16 ao 22</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Sandália Soft Baby')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="escolar" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-brand font-bold">Escolar</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-deep"></span> Preto / Marinho
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Tênis Fisioflex Infantil</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Leve, respirável e com palmilha anatômica de absorção de impacto. Perfeito para o dia inteiro na escola.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Numeração: 23 ao 37</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Tênis Fisioflex Infantil')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="escolar" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-brand font-bold">Escolar</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-coral-soft text-rose-700">
+                <span class="w-2 h-2 rounded-full bg-coral"></span> Multicor
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Tênis LED &amp; Aventura</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Diversão garantida a cada passo com luzes LED, fechamento fácil em tiras e solado antiderrapante resistente.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Numeração: 20 ao 32</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Tênis LED & Aventura')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="sandalias" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Sandálias</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-coral-soft text-rose-700">
+                <span class="w-2 h-2 rounded-full bg-coral"></span> Dourado / Rosa
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Sandália Festa &amp; Passeio</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Design delicado com tiras macias que não machucam e brilho na medida certa para aniversários e ocasiões especiais.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Numeração: 20 ao 36</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Sandália Festa & Passeio')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="sandalias" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Sandálias</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-sun-soft text-amber-800">
+                <span class="w-2 h-2 rounded-full bg-sun"></span> Vermelho / Azul
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Papete Conforto Verão</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Fácil de lavar, leve e super arejada para brincadeiras ao ar livre, praia e passeios em família.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Numeração: 20 ao 34</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Papete Conforto Verão')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article data-category="acessorios" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-sun font-bold">Acessórios</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-brand-soft text-brand-dark">
+                <span class="w-2 h-2 rounded-full bg-brand-light"></span> Sortidas
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Kit Meias Antiderrapantes</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Algodão macio e respirável com pontos antiderrapantes na sola para evitar escorregões dentro de casa.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Tamanhos: P ao G</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Kit Meias Antiderrapantes')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article data-category="acessorios" class="catalog-card reveal bg-white border border-cream-border rounded-3xl p-6 flex flex-col justify-between card-bibi shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-sun font-bold">Acessórios</span>
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-sun-soft text-amber-800">
+                <span class="w-2 h-2 rounded-full bg-sun"></span> Estampadas
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-deep mt-2.5">Mochilas &amp; Lancheiras</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Alças acolchoadas, material fácil de limpar e estampas alegres que combinam com o tênis favorito da criança.
+            </p>
+            <p class="text-xs font-bold text-coral mt-3">Linha Escolar &amp; Passeio</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openConsultationModal('Mochilas & Lancheiras')" class="w-full py-2.5 rounded-xl bg-brand-soft hover:bg-brand text-brand-dark hover:text-white text-xs font-bold transition cursor-pointer">
+              Consultar Disponibilidade &rarr;
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="text-center text-xs text-ink-subtle mt-8">
+        * Estoque de cores e numerações sujeito à disponibilidade na Loja 215 (Av. Raul Lopes, 1000).
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 5. FORMULÁRIO RÁPIDO DE CONSULTA / RESERVA ==================== -->
+  <section id="atendimento" class="py-20 lg:py-24 border-b border-cream-border bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.26em] text-brand">Atendimento Rápido</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-deep mt-2">
+          Consulte numeração e reserve seu par
+        </h2>
+        <p class="text-ink-muted text-sm sm:text-base mt-2">
+          Gere um protocolo exclusivo (<span class="font-mono font-bold text-coral">BB-XXXX</span>), copie a solicitação em 1 clique ou envie diretamente para o nosso WhatsApp.
+        </p>
+      </div>
+
+      <div class="bg-cream border border-cream-border rounded-3xl p-6 sm:p-9 shadow-soft">
+        <form id="quickConsultForm" class="space-y-4" novalidate>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickName" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1.5">Nome *</label>
+              <input type="text" id="quickName" required placeholder="Nome da mãe, pai ou responsável" class="w-full px-4 py-3 rounded-2xl bg-white border border-cream-border text-ink text-sm focus:outline-none focus:border-brand" />
+            </div>
+            <div>
+              <label for="quickPhone" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1.5">WhatsApp *</label>
+              <input type="tel" id="quickPhone" required placeholder="(86) 99999-9999" class="w-full px-4 py-3 rounded-2xl bg-white border border-cream-border text-ink text-sm focus:outline-none focus:border-brand" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickProduct" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1.5">Produto / Linha *</label>
+              <select id="quickProduct" class="w-full px-4 py-3 rounded-2xl bg-white border border-cream-border text-ink text-sm focus:outline-none focus:border-brand">
+                <option value="Tênis Primeiros Passos">Tênis Primeiros Passos</option>
+                <option value="Sandália Soft Baby">Sandália Soft Baby</option>
+                <option value="Tênis Fisioflex Infantil">Tênis Fisioflex Infantil</option>
+                <option value="Tênis LED & Aventura">Tênis LED &amp; Aventura</option>
+                <option value="Sandália Festa & Passeio">Sandália Festa &amp; Passeio</option>
+                <option value="Papete Conforto Verão">Papete Conforto Verão</option>
+                <option value="Kit Meias Antiderrapantes">Kit Meias Antiderrapantes</option>
+                <option value="Mochilas & Lancheiras">Mochilas &amp; Lancheiras</option>
+              </select>
+            </div>
+            <div>
+              <label for="quickSize" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1.5">Numeração Desejada (16 a 37) *</label>
+              <select id="quickSize" class="w-full px-4 py-3 rounded-2xl bg-white border border-cream-border text-ink text-sm focus:outline-none focus:border-brand js-size-select"></select>
+            </div>
+          </div>
+
+          <div>
+            <label for="quickNotes" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1.5">Observações *</label>
+            <textarea id="quickNotes" rows="2" required placeholder="Cor preferida, presente ou dúvida sobre o tamanho..." class="w-full px-4 py-3 rounded-2xl bg-white border border-cream-border text-ink text-sm focus:outline-none focus:border-brand"></textarea>
+          </div>
+
+          <div id="quickError" class="hidden p-3.5 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold"></div>
+
+          <button type="submit" class="w-full bg-gradient-to-r from-sun to-amber-500 hover:from-amber-500 hover:to-sun text-white font-bold py-3.5 rounded-2xl transition shadow-sunGlow cursor-pointer">
+            Gerar Protocolo BB-XXXX
+          </button>
+        </form>
+
+        <!-- Resultado do Protocolo -->
+        <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-white border-2 border-brand/25 space-y-3 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-display text-lg font-bold text-brand-deep">Solicitação Registrada!</span>
+            <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-brand-deep text-sun-bright font-mono text-xs font-bold"></span>
+          </div>
+
+          <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-ink-muted bg-cream p-4 rounded-xl border border-cream-border leading-relaxed"></pre>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="copySummary('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-cream-border bg-cream hover:border-brand text-brand-deep text-xs font-bold transition cursor-pointer">
+                Copiar Solicitação
+              </button>
+              <button type="button" onclick="sendSummaryToWhatsApp('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition cursor-pointer">
+                Enviar no WhatsApp
+              </button>
+            </div>
+            <span id="quickCopyFeedback" class="text-xs text-emerald-700 font-bold hidden">Copiado!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. LOCALIZAÇÃO & CONTATO ==================== -->
+  <section id="localizacao" class="py-20 lg:py-24 bg-cream-soft/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.26em] text-brand">Localização &amp; Contato</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-deep mt-2">
+          Venha nos visitar na Loja 215
+        </h2>
+        <p class="text-ink-muted text-sm sm:text-base mt-2">
+          Estamos na Avenida Raul Lopes, Bairro Dos Noivos, em Teresina - PI.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <!-- Endereço -->
+        <div class="p-6 rounded-3xl bg-white border border-cream-border card-bibi flex flex-col justify-between shadow-sm">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-brand font-bold">Endereço Completo</p>
+            <p class="font-display text-xl font-bold text-brand-deep mt-2">Av. Raul Lopes, 1000 — Loja 215</p>
+            <p class="text-sm text-ink-muted mt-1">Bairro Dos Noivos • Teresina - PI</p>
+            <p class="text-xs text-ink-subtle mt-0.5">CEP 64048-110</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Raul+Lopes,+1000,+Dos+Noivos,+Teresina+-+PI,+64048-110" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-coral hover:text-brand-deep transition">
+            <span>Traçar Rota no Google Maps</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="p-6 rounded-3xl bg-white border border-cream-border card-bibi flex flex-col justify-between shadow-sm">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-brand font-bold">WhatsApp Oficial</p>
+            <p class="font-display text-2xl font-bold text-brand-deep mt-2">(86) 99999-0000</p>
+            <p class="text-xs text-ink-subtle mt-1">
+              Número de referência (editável na constante <code class="bg-cream px-1.5 py-0.5 rounded font-mono text-[11px]">WHATSAPP_NUMBER</code>).
+            </p>
+          </div>
+          <a href="https://wa.me/5586999990000" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-emerald-700 hover:underline js-wa-direct">
+            <span>Conversar no WhatsApp &rarr;</span>
+          </a>
+        </div>
+
+        <!-- Horários & E-mail -->
+        <div class="p-6 rounded-3xl bg-white border border-cream-border card-bibi flex flex-col justify-between shadow-sm">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-brand font-bold">Horários &amp; E-mail</p>
+            <p class="text-sm text-ink-muted mt-2">
+              <strong class="text-brand-deep">Seg a Sáb:</strong> 10:00 às 22:00
+            </p>
+            <p class="text-sm text-ink-muted mt-1">
+              <strong class="text-brand-deep">Dom e Feriados:</strong> 14:00 às 20:00
+            </p>
+            <a href="mailto:contato@bibicalcadosthe.com.br" class="font-semibold text-brand mt-3 block hover:underline break-all text-xs sm:text-sm">
+              contato@bibicalcadosthe.com.br
+            </a>
+          </div>
+          <span class="mt-4 text-xs text-ink-subtle">Ativa desde 30/06/2009</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-brand-deep text-sky-100 py-12 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/15">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-white/10 border border-sun-bright/60 flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <ellipse cx="22" cy="27" rx="8" ry="6.5" fill="#FFFFFF" />
+              <circle cx="14.5" cy="17.5" r="2.7" fill="#FBBF24" />
+              <circle cx="20" cy="13.5" r="2.9" fill="#FBBF24" />
+              <circle cx="26.2" cy="14.5" r="2.7" fill="#FBBF24" />
+              <circle cx="30.5" cy="19.2" r="2.3" fill="#F43F5E" />
+              <text x="22" y="30.2" text-anchor="middle" fill="#0369A1" font-family="Quicksand, sans-serif" font-weight="700" font-size="9.5">BC</text>
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-lg font-bold text-white tracking-tight">Bibi Calçados — Loja 215</span>
+            <p class="text-sky-200 mt-0.5">Calçados infantis confortáveis, anatômicos e estilosos em Teresina - PI.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-6 font-semibold text-white">
+          <a href="#inicio" class="hover:text-sun-bright transition">Início</a>
+          <a href="#sobre" class="hover:text-sun-bright transition">Sobre</a>
+          <a href="#catalogo" class="hover:text-sun-bright transition">Catálogo</a>
+          <a href="#atendimento" class="hover:text-sun-bright transition">Atendimento</a>
+          <a href="#localizacao" class="hover:text-sun-bright transition">Localização</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-white font-semibold">
+            P &amp; R Comércio de Calçados LTDA (Bibi / Bibi Calçados) — CNPJ: 10.941.232/0001-06
+          </p>
+          <p class="text-sky-200 mt-0.5">
+            Situação: Ativa • Abertura: 30/06/2009 • Avenida Raul Lopes, 1000 — Loja 215, Bairro Dos Noivos, Teresina - PI, CEP 64048-110
+          </p>
+        </div>
+        <p class="sm:text-right text-sky-200">
+          &copy; <span id="currentYear"></span> Bibi Calçados Teresina. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL INTERATIVO DE CONSULTA ==================== -->
+  <div id="consultModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-brand-deep/65 backdrop-blur-sm p-4">
+    <div class="bg-white border border-cream-border rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button onclick="closeConsultationModal()" aria-label="Fechar modal" class="absolute top-4 right-4 text-ink-subtle hover:text-brand-deep p-1.5 rounded-xl hover:bg-cream transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.24em] text-brand font-bold">Consulta de Numeração</span>
+      <h3 class="font-display text-2xl font-bold text-brand-deep mt-1">Bibi Calçados — Loja 215</h3>
+      <p class="text-xs text-ink-subtle mt-1 mb-5">Gere seu protocolo exclusivo BB-XXXX e envie pelo WhatsApp.</p>
+
+      <form id="modalConsultForm" class="space-y-3.5" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1">Nome *</label>
+          <input type="text" id="modalName" required placeholder="Nome da mãe, pai ou responsável" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-ink text-sm focus:outline-none focus:border-brand" />
+        </div>
+
+        <div>
+          <label for="modalPhone" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1">WhatsApp *</label>
+          <input type="tel" id="modalPhone" required placeholder="(86) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-ink text-sm focus:outline-none focus:border-brand" />
+        </div>
+
+        <div>
+          <label for="modalProduct" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1">Produto / Linha *</label>
+          <select id="modalProduct" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-ink text-sm focus:outline-none focus:border-brand">
+            <option value="Tênis Primeiros Passos">Tênis Primeiros Passos</option>
+            <option value="Sandália Soft Baby">Sandália Soft Baby</option>
+            <option value="Tênis Fisioflex Infantil">Tênis Fisioflex Infantil</option>
+            <option value="Tênis LED & Aventura">Tênis LED &amp; Aventura</option>
+            <option value="Sandália Festa & Passeio">Sandália Festa &amp; Passeio</option>
+            <option value="Papete Conforto Verão">Papete Conforto Verão</option>
+            <option value="Kit Meias Antiderrapantes">Kit Meias Antiderrapantes</option>
+            <option value="Mochilas & Lancheiras">Mochilas &amp; Lancheiras</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalSize" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1">Numeração Desejada (16 a 37) *</label>
+          <select id="modalSize" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-ink text-sm focus:outline-none focus:border-brand js-size-select"></select>
+        </div>
+
+        <div>
+          <label for="modalNotes" class="block text-xs uppercase tracking-wider text-ink-subtle font-bold mb-1">Observações *</label>
+          <input type="text" id="modalNotes" required placeholder="Cor desejada, presente ou dúvida..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-ink text-sm focus:outline-none focus:border-brand" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold"></div>
+
+        <button type="submit" class="w-full bg-gradient-to-r from-sun to-amber-500 hover:from-amber-500 hover:to-sun text-white font-bold py-3 rounded-xl transition shadow-sunGlow cursor-pointer">
+          Gerar Protocolo BB-XXXX
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-cream border-2 border-brand/25 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-display text-base font-bold text-brand-deep">Protocolo Confirmado!</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-brand-deep text-sun-bright font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-ink-muted bg-white p-3 rounded-xl border border-cream-border leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copySummary('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-cream-border bg-white hover:border-brand text-brand-deep text-xs font-bold transition cursor-pointer">
+              Copiar Solicitação
+            </button>
+            <button type="button" onclick="sendSummaryToWhatsApp('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition cursor-pointer">
+              Enviar no WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-emerald-700 font-bold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Constante editável do WhatsApp oficial da Bibi Calçados (Teresina - PI)
+    const WHATSAPP_NUMBER = '5586999990000';
+
+    // Atualiza links diretos de WhatsApp usando a constante acima
+    document.querySelectorAll('.js-wa-direct, #heroWhatsappLink').forEach(el => {
+      el.setAttribute('href', `https://wa.me/${WHATSAPP_NUMBER}`);
+    });
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Popula dinamicamente as numerações de 16 a 37 em todos os selects de tamanho
+    document.querySelectorAll('.js-size-select').forEach(select => {
+      for (let size = 16; size <= 37; size++) {
+        const option = document.createElement('option');
+        option.value = String(size);
+        option.textContent = `Nº ${size}`;
+        if (size === 24) option.selected = true;
+        select.appendChild(option);
+      }
+    });
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro em tempo real do catálogo
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const catalogCards = document.querySelectorAll('.catalog-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-brand', 'text-white', 'font-bold');
+          b.classList.add('text-ink-muted', 'font-medium');
+        });
+        btn.classList.add('bg-brand', 'text-white', 'font-bold');
+        btn.classList.remove('text-ink-muted', 'font-medium');
+
+        const filter = btn.getAttribute('data-filter');
+        catalogCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal
+    const consultModal = document.getElementById('consultModal');
+    const modalProductSelect = document.getElementById('modalProduct');
+
+    function openConsultationModal(productName) {
+      if (productName && modalProductSelect) {
+        modalProductSelect.value = productName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      consultModal.classList.remove('hidden');
+      consultModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeConsultationModal() {
+      consultModal.classList.add('hidden');
+      consultModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    consultModal.addEventListener('click', (e) => {
+      if (e.target === consultModal) closeConsultationModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !consultModal.classList.contains('hidden')) {
+        closeConsultationModal();
+      }
+    });
+
+    // Gerador de protocolo exclusivo BB-XXXX
+    function buildProtocol(name, phone, product, size, notes) {
+      const protocol = 'BB-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `BIBI CALÇADOS — LOJA 215\n` +
+        `P & R Comércio de Calçados LTDA | CNPJ: 10.941.232/0001-06\n` +
+        `Protocolo: ${protocol}\n` +
+        `Nome: ${name}\n` +
+        `WhatsApp: ${phone}\n` +
+        `Produto/Linha: ${product}\n` +
+        `Numeração Desejada: Nº ${size}\n` +
+        `Observações: ${notes}\n` +
+        `Loja: Av. Raul Lopes, 1000 — Loja 215, Dos Noivos, Teresina - PI`;
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário rápido
+    document.getElementById('quickConsultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const product = document.getElementById('quickProduct').value;
+      const size = document.getElementById('quickSize').value;
+      const notes = document.getElementById('quickNotes').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !phone || !notes) {
+        errorBox.textContent = 'Por favor, preencha Nome, WhatsApp e Observações para gerar seu protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, phone, product, size, notes);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do modal
+    document.getElementById('modalConsultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const product = modalProductSelect.value;
+      const size = document.getElementById('modalSize').value;
+      const notes = document.getElementById('modalNotes').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !notes) {
+        errorBox.textContent = 'Por favor, preencha Nome, WhatsApp e Observações para gerar seu protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, phone, product, size, notes);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar solicitação com 1 clique
+    function copySummary(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.textContent = 'Copiado!';
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar solicitação formatada direto para o WhatsApp
+    function sendSummaryToWhatsApp(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Bibi Calçados! Gostaria de consultar a disponibilidade abaixo:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
